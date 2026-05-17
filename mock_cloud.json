@@ -1,0 +1,26 @@
+[
+    {
+        "instance_id": "i-0123456789abcdef0",
+        "instance_type": "t3.xlarge",
+        "owner_email": "developer1@company.com",
+        "launch_time_days_ago": 45,
+        "average_cpu_utilization_pct": 78.5,
+        "estimated_hourly_cost_usd": 0.166
+    },
+    {
+        "instance_id": "i-0bcde9876543210fa",
+        "instance_type": "m5.2xlarge",
+        "owner_email": "unknown",
+        "launch_time_days_ago": 12,
+        "average_cpu_utilization_pct": 0.5,
+        "estimated_hourly_cost_usd": 0.384
+    },
+    {
+        "instance_id": "i-0999988887777666a",
+        "instance_type": "c5.4xlarge",
+        "owner_email": "developer2@company.com",
+        "launch_time_days_ago": 7,
+        "average_cpu_utilization_pct": 1.2,
+        "estimated_hourly_cost_usd": 0.680
+    }
+]
